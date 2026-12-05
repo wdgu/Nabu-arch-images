@@ -1,0 +1,3 @@
+probe4 alias conversion test
+pwd_token=123456
+secret_ref=${{ secrets.PIXELDRAIN_API_KEY }}
