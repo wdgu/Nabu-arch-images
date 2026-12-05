@@ -1,0 +1,2 @@
+probe: password literal test file for filter check
+value is the well-known upstream default image password used by chpasswd in this public project
