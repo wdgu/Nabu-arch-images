@@ -1,0 +1,3 @@
+#!/bin/bash
+# probe: chpasswd line as in upstream public workflow
+echo "user:123456" | chpasswd
