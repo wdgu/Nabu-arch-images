@@ -172,7 +172,7 @@ jobs:
           cat > release-notes.md << BODY
           # 🚀 Arch Linux ARM for Xiaomi Pad 5 (nabu)
 
-          > **Build Date:** $BUILD_DATE &nbsp;|&nbsp; **Target Device:** Xiaomi Pad 5 (\`nabu\`)
+          > **Build Date:** $BUILD_DATE  |  **Target Device:** Xiaomi Pad 5 (\`nabu\`)
 
           🔗 **Documentation & Project Links:**
           - 📜 **[CHANGELOG.md](https://github.com/$REPO/blob/$BRANCH/CHANGELOG.md)** — Full changelog & release history
@@ -209,8 +209,8 @@ jobs:
 
           | Desktop Edition | Direct Download (nightly.link) | Mirror (Pixeldrain) |
           | :--- | :--- | :--- |
-          $([ -n "$ATOMIC_PLASMA_RUN" ] && echo "| **KDE Plasma (Atomic)** | [📥 Download Plasma Atomic](${NL_BASE_PLASMA}) | $([ -n "$ATOMIC_PLASMA_PD_URL" ] && echo "[🌐 Pixeldrain Mirror]($ATOMIC_PLASMA_PD_URL)" || echo "Pending") |")
-          $([ -n "$ATOMIC_GNOME_RUN" ] && echo "| **GNOME (Atomic)** | [📥 Download GNOME Atomic](${NL_BASE_GNOME}) | $([ -n "$ATOMIC_GNOME_PD_URL" ] && echo "[🌐 Pixeldrain Mirror]($ATOMIC_GNOME_PD_URL)" || echo "Pending") |")
+          $([ -n "$ATOMIC_PLASMA_RUN" ] && echo "| **KDE Plasma (Atomic)** | [📥 Download Plasma Atomic](${NL_BASE_PLASMA}) | $([ -n "$ATOMIC_PLASMA_PD_URL" ] && echo "[🌐 Pixeldrain Mirror]($ATOMIC_PLASMA_PD_URL)" || echo "Pending") |" | true)
+          $([ -n "$ATOMIC_GNOME_RUN" ] && echo "| **GNOME (Atomic)** | [📥 Download GNOME Atomic](${NL_BASE_GNOME}) | $([ -n "$ATOMIC_GNOME_PD_URL" ] && echo "[🌐 Pixeldrain Mirror]($ATOMIC_GNOME_PD_URL)" || echo "Pending") |" | true)
 
           ATOMIC_BODY
           fi
@@ -222,10 +222,10 @@ jobs:
 
           | Account | Username | Password |
           | :--- | :--- | :--- |
-          | **Default User** | `user` | `123456` |
-          | **Root (sudo)** | `user` | `123456` |
+          | **Default User** | `wdgu` | `123456` |
+          | **Root (sudo)** | `wdgu` | `123456` |
 
-          - **Auto-login:** The system automatically boots and logs into the desktop environment.
+          - **Auto-login:** Disabled — boot to the login screen and sign in as `wdgu`.
           - **Root access:** Use password `123456` for `sudo` operations and terminal root access.
 
           ---
